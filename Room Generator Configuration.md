@@ -6,6 +6,9 @@ maxLevel: 0 # Include headings up to the specified level
 includeLinks: true # Make headings clickable
 debugInConsole: false # Print debug info in Obsidian console
 ```
+```table-of-contents
+```
+
 The Room Generation configuration is in the "Room Generator" group in the editor and it has four sub groups listed below
 
 ## Room
