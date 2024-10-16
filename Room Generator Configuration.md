@@ -1,13 +1,12 @@
-```table-of-contents
-title: 
-style: nestedList # TOC style (nestedList|nestedOrderedList|inlineFirstLevel)
-minLevel: 0 # Include headings from the specified level
-maxLevel: 0 # Include headings up to the specified level
-includeLinks: true # Make headings clickable
-debugInConsole: false # Print debug info in Obsidian console
-```
-```table-of-contents
-```
+- [Room](app://obsidian.md/index.html#Room)
+    - [Start](app://obsidian.md/index.html#Start)
+    - [Number of Rooms](app://obsidian.md/index.html#Number%20of%20Rooms)
+    - [Min Room Size](app://obsidian.md/index.html#Min%20Room%20Size)
+    - [Max Room Size](app://obsidian.md/index.html#Max%20Room%20Size)
+    - [Start](app://obsidian.md/index.html#Start)
+- [Grid Map](app://obsidian.md/index.html#Grid%20Map)
+- [Generator Cell](app://obsidian.md/index.html#Generator%20Cell)
+- [Character](app://obsidian.md/index.html#Character)
 
 The Room Generation configuration is in the "Room Generator" group in the editor and it has four sub groups listed below
 
