@@ -1,0 +1,2 @@
+1.  Install the "Ace Generator" plugin from the AssetLib or grab the AnomalyAcesGenerator addon folder (addons/anomalyAcesGenerator) from [Anomaly Aces Table Plugin](https://github.com/AnomalyAces/Anomaly-Aces-Table-Plugin)
+2. Enable the "Aces Generator" plugin from Project -> Project Settings -> Plugins

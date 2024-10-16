@@ -1,0 +1,2 @@
+1. In your scene tree select a place you would like the table to appear and click the "Instantiate Child Scene" button
+2. Search "AceRoomGenerator" and select AceRoomGenerator.tscn. You should have a child node ![[AceRoomGenerator.svg|16]] AceRoomGenerator in your scene tree

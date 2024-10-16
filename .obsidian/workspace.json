@@ -6,7 +6,7 @@
       {
         "id": "e970534603ed7918",
         "type": "tabs",
-        "dimension": 63.84228187919463,
+        "dimension": 48.64864864864865,
         "children": [
           {
             "id": "d8a3841de039b858",
@@ -14,18 +14,19 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Room Generator Configuration.md",
                 "mode": "source",
                 "source": false
               }
-            }
+            },
+            "group": "5e1881e5a3ae72f8"
           }
         ]
       },
       {
         "id": "9eedc1f0faeadab0",
         "type": "tabs",
-        "dimension": 36.15771812080537,
+        "dimension": 51.35135135135135,
         "children": [
           {
             "id": "ff5511dd6839b8a7",
@@ -33,11 +34,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Room Generator Configuration.md",
                 "mode": "preview",
                 "source": false
               }
-            }
+            },
+            "group": "5e1881e5a3ae72f8"
           }
         ]
       }
@@ -89,7 +91,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "501c204aee8f0e34",
@@ -105,7 +107,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Room Generator Configuration.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -122,7 +124,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Room Generator Configuration.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -145,7 +147,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "Room Generator Configuration.md"
               }
             }
           }
@@ -166,8 +168,16 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "ff5511dd6839b8a7",
+  "active": "d8a3841de039b858",
   "lastOpenFiles": [
-    "_Sidebar.md"
+    "Home.md",
+    "Room Generator Configuration.md",
+    "_Sidebar.md",
+    "Room Generator Node Tree.md",
+    "Add Room Generator.md",
+    "images/AceDungeonGenerator.svg",
+    "images/AceRoomGenerator.svg",
+    "Add Ace Generator to your project.md",
+    "images"
   ]
 }
