@@ -1,12 +1,12 @@
-- [Room](app://obsidian.md/index.html#Room)
-    - [Start](app://obsidian.md/index.html#Start)
-    - [Number of Rooms](app://obsidian.md/index.html#Number%20of%20Rooms)
-    - [Min Room Size](app://obsidian.md/index.html#Min%20Room%20Size)
-    - [Max Room Size](app://obsidian.md/index.html#Max%20Room%20Size)
-    - [Start](app://obsidian.md/index.html#Start)
-- [Grid Map](app://obsidian.md/index.html#Grid%20Map)
-- [Generator Cell](app://obsidian.md/index.html#Generator%20Cell)
-- [Character](app://obsidian.md/index.html#Character)
+- [Room](#Room)
+    - [Start](#Start)
+    - [Number of Rooms](#Number%20of%20Rooms)
+    - [Min Room Size](#Min%20Room%20Size)
+    - [Max Room Size](l#Max%20Room%20Size)
+    - [Start](#Start)
+- [Grid Map](#Grid%20Map)
+- [Generator Cell](#Generator%20Cell)
+- [Character](#Character)
 
 The Room Generation configuration is in the "Room Generator" group in the editor and it has four sub groups listed below
 
