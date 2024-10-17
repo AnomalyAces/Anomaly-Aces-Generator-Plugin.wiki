@@ -1,4 +1,4 @@
-- [[#How to create GeneratorCell]]
+- [How to Create GeneratorCell](#How%20to%20Create%20GeneratorCell)
 - [Tips](#Tips)
 - [Scene Tree](#Scene%20Tree)
     - [floor](#floor)
@@ -25,7 +25,7 @@
 
 ## Tips
 ### Grid Map Cell Size and Generator Cell
-Your [[Room Generator Configuration#Cell Size|Cell Size]] should be determined by how many 1x1 cells it takes to build the generator scene
+Your [Cell Size](Room%20Generator%20Configuration.md#Cell%20Size) should be determined by how many 1x1 cells it takes to build the generator scene
 
 ### Importing 3D Assets
 If you have converted your 3D asset (.fbx, .gltf, .etc) into a Godot Scene, find the mesh of the object in that scene. Make that mesh unique and save it as a mesh in another location to reference it later. 
