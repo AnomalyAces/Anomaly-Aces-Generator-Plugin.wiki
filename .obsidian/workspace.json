@@ -9,7 +9,7 @@
         "dimension": 48.64864864864865,
         "children": [
           {
-            "id": "d8a3841de039b858",
+            "id": "2fcbaff136fd7abf",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -19,7 +19,7 @@
                 "source": false
               }
             },
-            "group": "5e1881e5a3ae72f8"
+            "group": "e875f9218b7522d6"
           }
         ]
       },
@@ -35,11 +35,11 @@
               "type": "markdown",
               "state": {
                 "file": "Room Generator Configuration.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               }
             },
-            "group": "5e1881e5a3ae72f8"
+            "group": "e875f9218b7522d6"
           }
         ]
       }
@@ -168,16 +168,21 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "d8a3841de039b858",
+  "active": "2fcbaff136fd7abf",
   "lastOpenFiles": [
-    "Home.md",
+    "GeneratorCell.md",
     "Room Generator Configuration.md",
-    "_Sidebar.md",
-    "Room Generator Node Tree.md",
+    "().md",
+    "GeneratorDoor.md",
+    "Custom Types.md",
     "Add Room Generator.md",
+    "Home.md",
+    "Room Generator Node Tree.md",
+    "Add Ace Generator to your project.md",
+    "images/GeneratorCellUnits.svg",
+    "_Sidebar.md",
     "images/AceDungeonGenerator.svg",
     "images/AceRoomGenerator.svg",
-    "Add Ace Generator to your project.md",
     "images"
   ]
 }

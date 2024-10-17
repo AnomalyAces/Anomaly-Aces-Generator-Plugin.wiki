@@ -5,3 +5,4 @@
 	- [[Room Generator Configuration]]
 	- [[Room Generator Node Tree]]
 - Dungeon Generator
+- [[Custom Types]]

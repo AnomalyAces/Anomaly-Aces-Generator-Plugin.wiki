@@ -1,11 +1,9 @@
-```table-of-contents
-title: 
-style: nestedList # TOC style (nestedList|nestedOrderedList|inlineFirstLevel)
-minLevel: 0 # Include headings from the specified level
-maxLevel: 0 # Include headings up to the specified level
-includeLinks: true # Make headings clickable
-debugInConsole: false # Print debug info in Obsidian console
-```
+- [WorldEnvironment](#WorldEnvironment)
+- [DirectionalLight3D](#DirectionalLight3D)
+- [GridMap](#GridMap)
+- [RoomMesh](#RoomMesh)
+- [DemoCharacter](#DemoCharacter)
+
 ## WorldEnvironment
 Default world environment to give the world some pop while generating the rooms. Feel free to edit or remove this node from the Room Generator by making the children editable
 
