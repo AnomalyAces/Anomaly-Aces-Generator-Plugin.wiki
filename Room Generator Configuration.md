@@ -5,13 +5,13 @@
     - [Max Room Size](#Max%20Room%20Size)
     - [Start](#Start)
 - [Generator Cell](#Generator%20Cell)
-	- [[#Room Cell Scene]]
-	- [[#Door Type]]
+	- [Room Cell Scene](#Room%20Cell%20Scene)
+	- [Door Type](#Door%20Type)
 - [Grid Map](#Grid%20Map)
-	- [[#Cell Size]]
-	- [[#Mesh Library]]
+	- [Cell Size](#Cell%20Size)
+	- [Mesh Library](#Mesh%20Library)
 - [Character](#Character)
-	- [[#Player]]
+	- [Player](#Player)
 
 The Room Generation configuration is in the "Room Generator" group in the editor and it has four sub groups listed below
 
